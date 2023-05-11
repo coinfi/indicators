@@ -73,7 +73,7 @@ module Enumerable
 
   def sum
     return self.inject(0){|accum, i| accum + i }
-  end
+  end unless method_defined? :sum
 
   def mean
     return self.sum / self.length.to_f
